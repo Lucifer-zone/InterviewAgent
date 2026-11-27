@@ -3,7 +3,7 @@
 AI-powered mock technical interviewer that adapts problem selection to your skill level, target companies, and observed weaknesses. Built with Python, LangGraph, a pluggable LLM backend (Ollama or Gemini), SQLite, and Gradio.
 
 ## Demo
-[![Demo](demo.gif)](https://github.com/wey-gu/ducter)
+[![InterviewAgent: Master Your Technical Interviews](https://repoclip.io/api/badge/46c2b866-d407-4aa9-99a9-8ba348922d7b)](https://repoclip.io/v/46c2b866-d407-4aa9-99a9-8ba348922d7b)
 
 ## What it does
 - Pulls real LeetCode problems via GraphQL and picks one based on a rule-driven mix of monthly focus plan, target-company patterns, and the patterns where your recent average is lowest.
